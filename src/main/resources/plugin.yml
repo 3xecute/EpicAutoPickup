@@ -1,0 +1,29 @@
+name: EpicAutoPickup
+version: 1.0.0
+main: dev.autopickup.AutoPickupPlugin
+api-version: '1.20'
+author: execute
+description: Advanced auto pickup plugin with GUI, filters, chest storage and more.
+
+softdepend:
+  - PlaceholderAPI
+
+permissions:
+  autopickup.use:
+    description: Basic autopickup usage
+    default: true
+  autopickup.vip:
+    description: VIP tier - longer duration
+    default: false
+  autopickup.admin:
+    description: Admin tier - unlimited duration + bypass
+    default: op
+  autopickup.reload:
+    description: Reload the plugin
+    default: op
+
+commands:
+  ap:
+    description: AutoPickup main command
+    usage: /ap [open <seconds> | stop | status | reload | setchest]
+    aliases: [autopickup, epicap]

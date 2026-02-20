@@ -1,0 +1,173 @@
+# =============================================
+# AutoPickup - Türkçe Mesajlar
+# =============================================
+# Renk kodları: & kullanın (&a, &b, &c ...)
+# Değişkenler: {player}, {time}, {remaining}, {item}, {amount}, {world}
+
+prefix: "&8[&bAP&8] &7"
+
+# Genel
+no-permission: "&cBu komutu kullanmak için yetkiniz yok."
+player-only: "&cBu komut sadece oyuncular tarafından kullanılabilir."
+invalid-usage: "&cGeçersiz kullanım! /ap yazarak menüyü açın."
+invalid-number: "&cLütfen geçerli bir sayı girin."
+plugin-reloaded: "&aPlugin başarıyla yeniden yüklendi!"
+unknown-command: "&cBilinmeyen komut. /ap yazarak menüyü açın."
+
+# AutoPickup Açma/Kapama
+ap-enabled: "&aOtomatik eşya toplama &e{time} saniye &aboyunca aktif edildi!"
+ap-disabled: "&cOtomatik eşya toplama devre dışı bırakıldı."
+ap-already-enabled: "&eOtomatik eşya toplama zaten açık! Kalan süre: &b{remaining}s"
+ap-already-disabled: "&cOtomatik eşya toplama zaten kapalı."
+ap-expired: "&cOtomatik eşya toplama süresi doldu."
+ap-stopped: "&cOtomatik eşya toplama durduruldu."
+
+# Süre
+duration-too-long: "&cMaksimum süre: &e{max} &csaniye."
+duration-must-positive: "&cSüre 0'dan büyük olmalıdır."
+
+# Cooldown
+cooldown-active: "&cTekrar kullanmak için &e{remaining}s &cbeklemeniz gerekiyor."
+
+# Status
+status-active: "&aOtomatik toplama &aaktif &7| Kalan süre: &b{remaining}s &7| Radius: &b{radius} blok"
+status-inactive: "&cOtomatik toplama &cdevre dışı."
+
+# Envanter
+inventory-full: "&cEnvanteriniz dolu! Eşyalar toplanamıyor."
+inventory-full-chest: "&cEnvanteriniz dolu! Eşyalar sandığa gönderiliyor."
+
+# Sandık
+chest-set: "&aSandık konumu kaydedildi: &b{world} {x} {y} {z}"
+chest-set-mode: "&eBir sandığa &bsağ tık &eyapın. &7(İptal için /ap yazın)"
+chest-not-set: "&cHenüz bir sandık belirlemediniz! /ap setchest ile belirleyin."
+chest-not-found: "&cKaydedilen sandık bulunamadı veya kaldırıldı."
+chest-full: "&cSandık dolu! Eşyalar envantere gönderiliyor."
+chest-full-no-fallback: "&cSandık dolu ve envanteriniz de dolu! Eşyalar kaybedildi."
+
+# Filtre
+filter-added: "&aFiltre eklendi: &e{item}"
+filter-removed: "&cFiltre kaldırıldı: &e{item}"
+filter-already-exists: "&e{item} &czaten filtre listesinde."
+filter-not-found: "&e{item} &cfiltre listesinde bulunamadı."
+filter-cleared: "&cTüm filtreler temizlendi."
+filter-mode-whitelist: "&aFiltre modu: &eWhitelist &7(Sadece listelenenler toplanır)"
+filter-mode-blacklist: "&aFiltre modu: &eBlacklist &7(Listelenenler toplanmaz)"
+
+# Radius
+radius-set: "&aRadius &b{radius} &ablok olarak ayarlandı."
+radius-too-large: "&cMaksimum radius: &e{max} &cblok."
+radius-must-positive: "&cRadius 0'dan büyük olmalıdır."
+
+# Dünya
+world-disabled: "&cBu dünyada AutoPickup kullanılamaz."
+
+# Session Log
+session-log-header: "&8&m----&r &bOturum Özeti &8&m----"
+session-log-duration: "&7Süre: &b{duration}s"
+session-log-collected: "&7Toplanan eşya: &b{amount} adet"
+session-log-xp: "&7Toplanan XP: &b{xp}"
+session-log-footer: "&8&m-------------------"
+
+# ActionBar
+actionbar-active: "&bAP &a{remaining}s &7| &b{radius}blk &7| {storage}"
+actionbar-storage-inventory: "&aEnvanter"
+actionbar-storage-chest: "&6Sandık"
+
+# GUI Ana Menü
+gui-main-title: "§8» §bAutoPickup §8«"
+gui-enable-name: "&a▶ Aç"
+gui-enable-lore: |-
+  &7AutoPickup'ı etkinleştir.
+  &7
+  &7Kalan süre: &b{remaining}s
+  &7
+  &aKliklayın →
+gui-disable-name: "&c■ Kapat"
+gui-disable-lore: |-
+  &7AutoPickup'ı devre dışı bırak.
+  &7
+  &cKliklayın →
+gui-status-active-name: "&a● Durum: Aktif"
+gui-status-inactive-name: "&c● Durum: Devre Dışı"
+gui-status-lore: |-
+  &7Kalan süre: &b{remaining}s
+  &7Radius: &b{radius} blok
+  &7Depolama: &b{storage}
+gui-settings-name: "&b⚙ Ayarlar"
+gui-settings-lore: |-
+  &7Ses, parçacık ve
+  &7diğer ayarları düzenle.
+  &7
+  &bKliklayın →
+gui-filter-name: "&e⚗ Filtre"
+gui-filter-lore: |-
+  &7Hangi eşyaların
+  &7toplanacağını seç.
+  &7
+  &eKliklayın →
+gui-storage-name: "&6🗄 Depolama"
+gui-storage-lore: |-
+  &7Eşyaların envantere mi
+  &7sandığa mı gittiğini seç.
+  &7
+  &6Kliklayın →
+gui-log-name: "&d📊 Oturum Logu"
+gui-log-lore: |-
+  &7Toplanan eşya: &b{amount}
+  &7Toplanan XP: &b{xp}
+  &7Son oturum: &b{duration}s
+gui-back-name: "&7← Geri"
+gui-close-name: "&c✖ Kapat"
+
+# GUI Settings Menü
+gui-sound-toggle-name: "&bSes: {state}"
+gui-sound-toggle-lore: |-
+  &7Ses efektlerini aç/kapat.
+  &7
+  &bKliklayın →
+gui-particle-toggle-name: "&dParçacık: {state}"
+gui-particle-toggle-lore: |-
+  &7Parçacık efektlerini aç/kapat.
+  &7
+  &dKliklayın →
+gui-actionbar-toggle-name: "&eActionBar: {state}"
+gui-actionbar-toggle-lore: "&7ActionBar göstergesini aç/kapat."
+gui-bossbar-toggle-name: "&aBossBar: {state}"
+gui-bossbar-toggle-lore: "&7BossBar sayacını aç/kapat."
+gui-xp-toggle-name: "&6XP Toplama: {state}"
+gui-xp-toggle-lore: "&7Otomatik XP toplamayı aç/kapat."
+gui-radius-name: "&bRadius: &e{radius} blok"
+gui-radius-lore: |-
+  &7Sol: Azalt | Sağ: Artır
+  &7Maks: &b{max}
+
+# GUI Storage Menü
+gui-storage-inventory-name: "&a📦 Envanter Modu"
+gui-storage-inventory-lore: |-
+  &7Eşyalar doğrudan
+  &7envanterinize gönderilir.
+  &7
+  &a{selected}
+gui-storage-chest-name: "&6🗃 Sandık Modu"
+gui-storage-chest-lore: |-
+  &7Eşyalar kayıtlı sandığınıza
+  &7gönderilir.
+  &7
+  &7Sandık: &b{chest_loc}
+  &7
+  &6{selected}
+gui-storage-setchest-name: "&eSandık Belirle"
+gui-storage-setchest-lore: |-
+  &7Bir sandığa sağ tık yaparak
+  &7sandık konumunu kaydedin.
+  &7
+  &eKliklayın →
+gui-storage-fallback-name: "&eFallback: {state}"
+gui-storage-fallback-lore: "&7Sandık dolunca envantere gönder."
+gui-selected: "&a▶ Seçili"
+gui-not-selected: "&7○ Seç"
+
+# Durumlar
+state-on: "&aAçık"
+state-off: "&cKapalı"

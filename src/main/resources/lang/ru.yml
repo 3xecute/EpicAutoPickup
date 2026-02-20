@@ -1,0 +1,155 @@
+# =============================================
+# AutoPickup - Русские сообщения
+# =============================================
+
+prefix: "&8[&bАП&8] &7"
+
+no-permission: "&cУ вас нет прав на использование этой команды."
+player-only: "&cЭта команда доступна только игрокам."
+invalid-usage: "&cНеверное использование! Введите /ap для открытия меню."
+invalid-number: "&cПожалуйста, введите корректное число."
+plugin-reloaded: "&aПлагин успешно перезагружен!"
+unknown-command: "&cНеизвестная команда. Введите /ap для открытия меню."
+
+ap-enabled: "&aАвтосбор включён на &e{time} секунд&a!"
+ap-disabled: "&cАвтосбор отключён."
+ap-already-enabled: "&eАвтосбор уже активен! Осталось: &b{remaining}с"
+ap-already-disabled: "&cАвтосбор уже отключён."
+ap-expired: "&cВремя автосбора истекло."
+ap-stopped: "&cАвтосбор остановлен."
+
+duration-too-long: "&cМаксимальная продолжительность: &e{max} &cсекунд."
+duration-must-positive: "&cПродолжительность должна быть больше 0."
+
+cooldown-active: "&cПодождите &e{remaining}с &cперед повторным использованием."
+
+status-active: "&aАвтосбор &aактивен &7| Осталось: &b{remaining}с &7| Радиус: &b{radius} блоков"
+status-inactive: "&cАвтосбор &cнеактивен."
+
+inventory-full: "&cВаш инвентарь заполнен! Предметы не могут быть подобраны."
+inventory-full-chest: "&cИнвентарь заполнен! Отправка предметов в сундук."
+
+chest-set: "&aМестоположение сундука сохранено: &b{world} {x} {y} {z}"
+chest-set-mode: "&eНажмите правой кнопкой мыши на сундук. &7(Отмена: /ap)"
+chest-not-set: "&cСундук не установлен! Используйте /ap setchest."
+chest-not-found: "&cСохранённый сундук не найден или был удалён."
+chest-full: "&cСундук заполнен! Отправка предметов в инвентарь."
+chest-full-no-fallback: "&cСундук и инвентарь заполнены! Предметы потеряны."
+
+filter-added: "&aФильтр добавлен: &e{item}"
+filter-removed: "&cФильтр удалён: &e{item}"
+filter-already-exists: "&e{item} &cуже есть в списке фильтров."
+filter-not-found: "&e{item} &cне найден в списке фильтров."
+filter-cleared: "&cВсе фильтры очищены."
+filter-mode-whitelist: "&aРежим фильтра: &eБелый список &7(Собираются только перечисленные)"
+filter-mode-blacklist: "&aРежим фильтра: &eЧёрный список &7(Перечисленные игнорируются)"
+
+radius-set: "&aРадиус установлен на &b{radius} &aблоков."
+radius-too-large: "&cМаксимальный радиус: &e{max} &cблоков."
+radius-must-positive: "&cРадиус должен быть больше 0."
+
+world-disabled: "&cАвтосбор недоступен в этом мире."
+
+session-log-header: "&8&m----&r &bИтоги сессии &8&m----"
+session-log-duration: "&7Продолжительность: &b{duration}с"
+session-log-collected: "&7Собрано предметов: &b{amount}"
+session-log-xp: "&7Собрано XP: &b{xp}"
+session-log-footer: "&8&m-------------------"
+
+actionbar-active: "&bАП &a{remaining}с &7| &b{radius}бл &7| {storage}"
+actionbar-storage-inventory: "&aИнвентарь"
+actionbar-storage-chest: "&6Сундук"
+
+gui-main-title: "§8» §bАвтосбор §8«"
+gui-enable-name: "&a▶ Включить"
+gui-enable-lore: |-
+  &7Включить автосбор.
+  &7
+  &7Осталось: &b{remaining}с
+  &7
+  &aНажмите →
+gui-disable-name: "&c■ Выключить"
+gui-disable-lore: |-
+  &7Выключить автосбор.
+  &7
+  &cНажмите →
+gui-status-active-name: "&a● Статус: Активен"
+gui-status-inactive-name: "&c● Статус: Неактивен"
+gui-status-lore: |-
+  &7Осталось: &b{remaining}с
+  &7Радиус: &b{radius} блоков
+  &7Хранилище: &b{storage}
+gui-settings-name: "&b⚙ Настройки"
+gui-settings-lore: |-
+  &7Изменить звуки, частицы
+  &7и другие параметры.
+  &7
+  &bНажмите →
+gui-filter-name: "&e⚗ Фильтр"
+gui-filter-lore: |-
+  &7Выберите какие предметы
+  &7будут собираться.
+  &7
+  &eНажмите →
+gui-storage-name: "&6🗄 Хранилище"
+gui-storage-lore: |-
+  &7Выберите где хранить
+  &7собранные предметы.
+  &7
+  &6Нажмите →
+gui-log-name: "&d📊 Журнал сессии"
+gui-log-lore: |-
+  &7Собрано предметов: &b{amount}
+  &7Собрано XP: &b{xp}
+  &7Последняя сессия: &b{duration}с
+gui-back-name: "&7← Назад"
+gui-close-name: "&c✖ Закрыть"
+
+gui-sound-toggle-name: "&bЗвук: {state}"
+gui-sound-toggle-lore: |-
+  &7Вкл/выкл звуковые эффекты.
+  &7
+  &bНажмите →
+gui-particle-toggle-name: "&dЧастицы: {state}"
+gui-particle-toggle-lore: |-
+  &7Вкл/выкл эффекты частиц.
+  &7
+  &dНажмите →
+gui-actionbar-toggle-name: "&eПанель действий: {state}"
+gui-actionbar-toggle-lore: "&7Вкл/выкл панель действий."
+gui-bossbar-toggle-name: "&aПолоска босса: {state}"
+gui-bossbar-toggle-lore: "&7Вкл/выкл таймер на полоске босса."
+gui-xp-toggle-name: "&6Сбор XP: {state}"
+gui-xp-toggle-lore: "&7Вкл/выкл автоматический сбор XP."
+gui-radius-name: "&bРадиус: &e{radius} блоков"
+gui-radius-lore: |-
+  &7Лкм: Уменьшить | Пкм: Увеличить
+  &7Макс: &b{max}
+
+gui-storage-inventory-name: "&a📦 Режим инвентаря"
+gui-storage-inventory-lore: |-
+  &7Предметы отправляются
+  &7прямо в ваш инвентарь.
+  &7
+  &a{selected}
+gui-storage-chest-name: "&6🗃 Режим сундука"
+gui-storage-chest-lore: |-
+  &7Предметы отправляются
+  &7в ваш зарегистрированный сундук.
+  &7
+  &7Сундук: &b{chest_loc}
+  &7
+  &6{selected}
+gui-storage-setchest-name: "&eУстановить сундук"
+gui-storage-setchest-lore: |-
+  &7Нажмите правой кнопкой мыши
+  &7на сундук, чтобы его зарегистрировать.
+  &7
+  &eНажмите →
+gui-storage-fallback-name: "&eРезерв: {state}"
+gui-storage-fallback-lore: "&7Отправлять в инвентарь когда сундук полон."
+gui-selected: "&a▶ Выбрано"
+gui-not-selected: "&7○ Выбрать"
+
+state-on: "&aВкл"
+state-off: "&cВыкл"

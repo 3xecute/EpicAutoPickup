@@ -1,0 +1,155 @@
+# =============================================
+# AutoPickup - English Messages
+# =============================================
+
+prefix: "&8[&bAP&8] &7"
+
+no-permission: "&cYou don't have permission to use this command."
+player-only: "&cThis command can only be used by players."
+invalid-usage: "&cInvalid usage! Type /ap to open the menu."
+invalid-number: "&cPlease enter a valid number."
+plugin-reloaded: "&aPlugin reloaded successfully!"
+unknown-command: "&cUnknown command. Type /ap to open the menu."
+
+ap-enabled: "&aAuto pickup enabled for &e{time} seconds&a!"
+ap-disabled: "&cAuto pickup has been disabled."
+ap-already-enabled: "&eAuto pickup is already active! Remaining: &b{remaining}s"
+ap-already-disabled: "&cAuto pickup is already disabled."
+ap-expired: "&cAuto pickup has expired."
+ap-stopped: "&cAuto pickup stopped."
+
+duration-too-long: "&cMaximum duration: &e{max} &cseconds."
+duration-must-positive: "&cDuration must be greater than 0."
+
+cooldown-active: "&cPlease wait &e{remaining}s &cbefore using again."
+
+status-active: "&aAuto pickup &aactive &7| Remaining: &b{remaining}s &7| Radius: &b{radius} blocks"
+status-inactive: "&cAuto pickup is &cinactive."
+
+inventory-full: "&cYour inventory is full! Items cannot be picked up."
+inventory-full-chest: "&cInventory full! Sending items to chest."
+
+chest-set: "&aChest location saved: &b{world} {x} {y} {z}"
+chest-set-mode: "&eRight-click a chest to register it. &7(Cancel: /ap)"
+chest-not-set: "&cNo chest set! Use /ap setchest to set one."
+chest-not-found: "&cSaved chest not found or was removed."
+chest-full: "&cChest is full! Sending items to inventory."
+chest-full-no-fallback: "&cChest and inventory are both full! Items lost."
+
+filter-added: "&aFilter added: &e{item}"
+filter-removed: "&cFilter removed: &e{item}"
+filter-already-exists: "&e{item} &cis already in the filter list."
+filter-not-found: "&e{item} &cnot found in filter list."
+filter-cleared: "&cAll filters cleared."
+filter-mode-whitelist: "&aFilter mode: &eWhitelist &7(Only listed items collected)"
+filter-mode-blacklist: "&aFilter mode: &eBlacklist &7(Listed items ignored)"
+
+radius-set: "&aRadius set to &b{radius} &ablocks."
+radius-too-large: "&cMaximum radius: &e{max} &cblocks."
+radius-must-positive: "&cRadius must be greater than 0."
+
+world-disabled: "&cAutoPickup is not available in this world."
+
+session-log-header: "&8&m----&r &bSession Summary &8&m----"
+session-log-duration: "&7Duration: &b{duration}s"
+session-log-collected: "&7Items collected: &b{amount}"
+session-log-xp: "&7XP collected: &b{xp}"
+session-log-footer: "&8&m-------------------"
+
+actionbar-active: "&bAP &a{remaining}s &7| &b{radius}blk &7| {storage}"
+actionbar-storage-inventory: "&aInventory"
+actionbar-storage-chest: "&6Chest"
+
+gui-main-title: "§8» §bAutoPickup §8«"
+gui-enable-name: "&a▶ Enable"
+gui-enable-lore: |-
+  &7Enable AutoPickup.
+  &7
+  &7Remaining: &b{remaining}s
+  &7
+  &aClick →
+gui-disable-name: "&c■ Disable"
+gui-disable-lore: |-
+  &7Disable AutoPickup.
+  &7
+  &cClick →
+gui-status-active-name: "&a● Status: Active"
+gui-status-inactive-name: "&c● Status: Inactive"
+gui-status-lore: |-
+  &7Remaining: &b{remaining}s
+  &7Radius: &b{radius} blocks
+  &7Storage: &b{storage}
+gui-settings-name: "&b⚙ Settings"
+gui-settings-lore: |-
+  &7Edit sounds, particles
+  &7and other options.
+  &7
+  &bClick →
+gui-filter-name: "&e⚗ Filter"
+gui-filter-lore: |-
+  &7Choose which items
+  &7get collected.
+  &7
+  &eClick →
+gui-storage-name: "&6🗄 Storage"
+gui-storage-lore: |-
+  &7Choose where items
+  &7are stored.
+  &7
+  &6Click →
+gui-log-name: "&d📊 Session Log"
+gui-log-lore: |-
+  &7Items collected: &b{amount}
+  &7XP collected: &b{xp}
+  &7Last session: &b{duration}s
+gui-back-name: "&7← Back"
+gui-close-name: "&c✖ Close"
+
+gui-sound-toggle-name: "&bSound: {state}"
+gui-sound-toggle-lore: |-
+  &7Toggle sound effects.
+  &7
+  &bClick →
+gui-particle-toggle-name: "&dParticles: {state}"
+gui-particle-toggle-lore: |-
+  &7Toggle particle effects.
+  &7
+  &dClick →
+gui-actionbar-toggle-name: "&eActionBar: {state}"
+gui-actionbar-toggle-lore: "&7Toggle ActionBar display."
+gui-bossbar-toggle-name: "&aBossBar: {state}"
+gui-bossbar-toggle-lore: "&7Toggle BossBar timer."
+gui-xp-toggle-name: "&6XP Collect: {state}"
+gui-xp-toggle-lore: "&7Toggle automatic XP collection."
+gui-radius-name: "&bRadius: &e{radius} blocks"
+gui-radius-lore: |-
+  &7Left: Decrease | Right: Increase
+  &7Max: &b{max}
+
+gui-storage-inventory-name: "&a📦 Inventory Mode"
+gui-storage-inventory-lore: |-
+  &7Items are sent directly
+  &7to your inventory.
+  &7
+  &a{selected}
+gui-storage-chest-name: "&6🗃 Chest Mode"
+gui-storage-chest-lore: |-
+  &7Items are sent to your
+  &7registered chest.
+  &7
+  &7Chest: &b{chest_loc}
+  &7
+  &6{selected}
+gui-storage-setchest-name: "&eSet Chest"
+gui-storage-setchest-lore: |-
+  &7Right-click a chest to
+  &7register it as your storage.
+  &7
+  &eClick →
+gui-storage-fallback-name: "&eFallback: {state}"
+gui-storage-fallback-lore: "&7Send to inventory when chest is full."
+gui-selected: "&a▶ Selected"
+gui-not-selected: "&7○ Select"
+
+state-on: "&aOn"
+state-off: "&cOff"

@@ -1,0 +1,154 @@
+# =============================================
+# AutoPickup Plugin Configuration
+# =============================================
+
+# Language: tr | en | ru
+language: tr
+
+# =============================================
+# Duration Limits (in seconds)
+# =============================================
+duration:
+  default-tier:
+    max: 600          # 10 minutes
+    default: 60       # 1 minute (when no time given)
+  vip-tier:
+    max: 3600         # 1 hour
+    default: 300      # 5 minutes
+  admin-tier:
+    max: -1           # -1 = unlimited
+    default: 600      # 10 minutes
+
+# =============================================
+# Cooldown (seconds between /ap open uses)
+# =============================================
+cooldown:
+  default-tier: 30
+  vip-tier: 10
+  admin-tier: 0
+
+# =============================================
+# Radius (blocks)
+# =============================================
+radius:
+  default-tier: 5
+  vip-tier: 10
+  admin-tier: 20
+  # Allow players to set custom radius up to max?
+  allow-custom: true
+
+# =============================================
+# Pickup Filters - Global Blacklist
+# Items in this list will NEVER be picked up
+# =============================================
+global-blacklist:
+  - BEDROCK
+  - BARRIER
+  - COMMAND_BLOCK
+
+# =============================================
+# XP Auto-collect
+# =============================================
+xp-collect: true
+
+# =============================================
+# Worlds where AutoPickup works
+# =============================================
+enabled-worlds:
+  - world
+  - world_nether
+  - world_the_end
+
+# =============================================
+# Sounds
+# =============================================
+sounds:
+  on-enable:
+    enabled: true
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 1.0
+    pitch: 1.2
+  on-disable:
+    enabled: true
+    sound: ENTITY_ITEM_PICKUP
+    volume: 1.0
+    pitch: 0.8
+  on-inventory-full:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_BASS
+    volume: 1.0
+    pitch: 0.5
+  on-chest-full:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_BASS
+    volume: 1.0
+    pitch: 0.3
+
+# =============================================
+# Particles
+# =============================================
+particles:
+  on-enable:
+    enabled: true
+    particle: VILLAGER_HAPPY
+    count: 20
+    spread: 0.5
+  on-disable:
+    enabled: true
+    particle: SMOKE_NORMAL
+    count: 15
+    spread: 0.3
+  on-inventory-full:
+    enabled: true
+    particle: VILLAGER_ANGRY
+    count: 10
+    spread: 0.4
+
+# =============================================
+# ActionBar timer display
+# =============================================
+actionbar:
+  enabled: true
+  update-interval: 20  # ticks (1 second)
+
+# =============================================
+# BossBar timer display
+# =============================================
+bossbar:
+  enabled: true
+  color: GREEN      # GREEN | RED | BLUE | YELLOW | PURPLE | WHITE | PINK
+  style: SOLID      # SOLID | SEGMENTED_6 | SEGMENTED_10 | SEGMENTED_12 | SEGMENTED_20
+
+# =============================================
+# Chest Storage Mode
+# =============================================
+chest:
+  # When chest is full, fallback to inventory?
+  fallback-to-inventory: true
+  # Particle on chest item delivery
+  particle-on-send:
+    enabled: false
+    particle: CRIT
+    count: 5
+
+# =============================================
+# Session Log
+# =============================================
+session-log:
+  enabled: true
+  show-on-disable: true
+
+# =============================================
+# PlaceholderAPI
+# =============================================
+placeholderapi:
+  enabled: true
+
+# =============================================
+# GUI Settings
+# =============================================
+gui:
+  main-menu-title: "§8» §bAutoPickup §8«"
+  settings-menu-title: "§8» §bSettings §8«"
+  filter-menu-title: "§8» §bFilter §8«"
+  storage-menu-title: "§8» §bStorage §8«"
